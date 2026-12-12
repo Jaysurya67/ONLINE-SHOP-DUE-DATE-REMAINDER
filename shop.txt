@@ -1,0 +1,12 @@
+ORD101,Ravi Kumar,Wireless Mouse,2026-12-05,Pending
+ORD102,Lakshmi Devi,Cotton Kurti,2026-12-07,Pending
+ORD103,Mohan Reddy,Steel Water Bottle,2026-12-08,Delivered
+ORD104,Sravani Naidu,Bluetooth Speaker,2026-12-09,Pending
+ORD105,Venkatesh Rao,Running Shoes,2026-12-10,Pending
+ORD106,Divya Teja,Study Lamp,2026-12-11,Pending
+ORD107,Ramesh Yadav,Backpack,2026-12-12,Pending
+ORD108,Pavan Kalyan,Phone Cover,2026-12-12,Pending
+ORD109,Nandini Sharma,Table Fan,2026-12-15,Pending
+ORD110,Bhargav Naidu,Notebook Set,2026-12-18,Pending
+ORD111,Keerthi Suresh,Face Wash,2026-12-20,Pending
+ORD112,Anil Kumar,Power Bank,2026-12-06,Delivered
